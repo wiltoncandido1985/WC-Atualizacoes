@@ -1,14 +1,2 @@
-{
-  "app": "DTWONDER",
-  "versionCode": 9,
-  "versionName": "2.0-beta05",
-  "obrigatoria": false,
-  "novidades": [
-    "Integração do Tailscale",
-    "Verificação automática de atualizações",
-    "Download de atualizações pelo aplicativo",
-    "Verificação de integridade do APK"
-  ],
-  "download": "https://github.com/wiltoncandido1985/WC-Atualizacoes/releases/download/v2.0-beta05/DTWONDER_v2.0_Beta05.apk",
-  "sha256": "01656bde9c50a09a4dd16a11b09c774b852e1162050b6b2e33f6f1cf259a470a"
+
 }
